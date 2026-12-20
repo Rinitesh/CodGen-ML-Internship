@@ -123,3 +123,22 @@ streamlit run app.py
 - **Name:** Rinitesh Singh
 - **Internship:** CodGen Virtual Internship Program — Machine Learning (October – November 2026)
 - **GitHub:** [github.com/Rinitesh/CodGen-ML-Internship](https://github.com/Rinitesh/CodGen-ML-Internship)
+
+---
+
+## 🤖 GenAI Extension: RAG Pipeline + LangChain AI Agent
+
+An "Ask CardioCare" assistant built on top of the trained model ([`genai/`](./genai), [`pages/2_Ask_CardioCare.py`](./pages/2_Ask_CardioCare.py)):
+
+- **RAG pipeline:** 5 knowledge documents (feature dictionary, model card, WHO CVD facts, BP/cholesterol ranges, exercise stress test markers) → 500-character chunks → `all-MiniLM-L6-v2` embeddings → **FAISS** vector database → top-3 semantic search with source citations.
+- **AI agent (LangChain + LangGraph):** a local LLM (Ollama `qwen2.5:7b`) that chooses between three tools (`predict_risk` calls the trained pipeline, `search_knowledge` runs the RAG search, `dataset_stats` summarises the training data) and keeps conversation memory.
+- **Evaluation:** 20 labelled questions. **Retrieval hit@3 = 100% (16/16)**. Tool-selection accuracy: `python genai/evaluate.py --agent`.
+
+```bash
+pip install -r genai/requirements-genai.txt
+ollama pull qwen2.5:7b
+python genai/build_index.py
+python genai/evaluate.py --agent
+streamlit run app.py
+```
+See [`genai/README_GENAI.md`](./genai/README_GENAI.md) for details.

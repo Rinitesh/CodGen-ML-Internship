@@ -1,0 +1,20 @@
+{"question": "What does the feature thalach mean?", "expected_source": "01_feature_dictionary.md", "expected_tool": "search_knowledge"}
+{"question": "What is oldpeak?", "expected_source": "01_feature_dictionary.md", "expected_tool": "search_knowledge"}
+{"question": "How is max_hr_deficit calculated?", "expected_source": "01_feature_dictionary.md", "expected_tool": "search_knowledge"}
+{"question": "What does the ca column represent?", "expected_source": "01_feature_dictionary.md", "expected_tool": "search_knowledge"}
+{"question": "Which model was chosen as the champion?", "expected_source": "02_model_card.md", "expected_tool": "search_knowledge"}
+{"question": "What ROC-AUC did the model reach?", "expected_source": "02_model_card.md", "expected_tool": "search_knowledge"}
+{"question": "How did threshold tuning change recall?", "expected_source": "02_model_card.md", "expected_tool": "search_knowledge"}
+{"question": "What are the limitations of this model?", "expected_source": "02_model_card.md", "expected_tool": "search_knowledge"}
+{"question": "How was data leakage avoided?", "expected_source": "02_model_card.md", "expected_tool": "search_knowledge"}
+{"question": "How many patients are in the dataset?", "expected_source": "02_model_card.md", "expected_tool": "search_knowledge"}
+{"question": "What is the average cholesterol for patients with and without disease?", "expected_tool": "dataset_stats"}
+{"question": "Compare the maximum heart rate between the two groups.", "expected_tool": "dataset_stats"}
+{"question": "Predict risk for: age 63, sex 1, cp 3, trestbps 145, chol 233, fbs 1, restecg 0, thalach 150, exang 0, oldpeak 2.3, slope 0, ca 0, thal 1", "expected_tool": "predict_risk"}
+{"question": "Predict risk for: age 41, sex 0, cp 1, trestbps 130, chol 204, fbs 0, restecg 0, thalach 172, exang 0, oldpeak 1.4, slope 2, ca 0, thal 2", "expected_tool": "predict_risk"}
+{"question": "How many people die from cardiovascular diseases each year worldwide?", "expected_source": "03_who_cardiovascular_diseases.md", "expected_tool": "search_knowledge"}
+{"question": "What are the behavioural risk factors for heart disease?", "expected_source": "03_who_cardiovascular_diseases.md", "expected_tool": "search_knowledge"}
+{"question": "Is a resting blood pressure of 145 considered high?", "expected_source": "04_blood_pressure_and_cholesterol.md", "expected_tool": "search_knowledge"}
+{"question": "What total cholesterol level counts as high?", "expected_source": "04_blood_pressure_and_cholesterol.md", "expected_tool": "search_knowledge"}
+{"question": "What is chronotropic incompetence?", "expected_source": "05_exercise_stress_test.md", "expected_tool": "search_knowledge"}
+{"question": "Why is downsloping ST depression a warning sign?", "expected_source": "05_exercise_stress_test.md", "expected_tool": "search_knowledge"}

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.venv/
+genai/faiss_index/
